@@ -55,5 +55,5 @@ def mptcp_status_page():
                            host=host)
 
 if __name__ == "__main__":
-    app.run(host="::", port=80, debug=True)
+    app.run(host="::", port=80, debug=False)
 
