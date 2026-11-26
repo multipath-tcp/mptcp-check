@@ -6,11 +6,6 @@ import os
 
 app = Flask(__name__)
 
-@app.errorhandler(404)
-def page_not_found(error):
-    # Render a custom 404 template
-    return render_template('404.html'), 404
-
 @app.route("/")
 def mptcp_status_page():
     """
